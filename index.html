@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Shashank Swami | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="variable.css" />
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="navbar.css" />
+    <link rel="stylesheet" href="sections.css" />
+    <link rel="stylesheet" href="animations.css" />
+    <link rel="stylesheet" href="theme.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body data-theme="dark">
+    <div class="app-background"></div>
+
+    <!-- NAVBAR -->
+    <nav id="navbar" class="navbar">
+      <div class="nav-inner">
+        <div class="logo">Shashank Swami</div>
+
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+        </ul>
+
+        <!-- CANVAS ROPE FOR THEME TOGGLE -->
+        <div class="lamp-wrapper">
+          <canvas id="ropeCanvas" width="100" height="300"></canvas>
+        </div>
+      </div>
+    </nav>
+
+    <!-- MAIN -->
+    <main>
+      <!-- HERO -->
+      <section id="home" class="hero hero-full reveal">
+        <!-- FLOATING ICONS (FULL SCREEN LAYER) -->
+        <div class="floating-icons">
+          <!-- unchanged icons -->
+          <i class="fab fa-git-alt float slow git"></i>
+          <i class="fab fa-github float medium github"></i>
+          <i class="fab fa-html5 float fast html"></i>
+          <i class="fab fa-css3-alt float slow css"></i>
+          <i class="fab fa-js float medium js"></i>
+          <i class="fab fa-python float fast python"></i>
+          <i class="fas fa-code float slow cpp" title="C / C++"></i>
+          <i class="fas fa-terminal float medium postman" title="Postman"></i>
+        </div>
+
+        <!-- CENTERED CONTENT CONTAINER -->
+        <div class="hero-container">
+          <div class="hero-wrapper">
+            <!-- TEXT CONTENT -->
+            <div class="hero-content">
+              <!-- MAIN INTRO -->
+              <h1 class="hero-title">
+                Hey, <span class="accent">Shashank Swami</span> here 👋
+              </h1>
+
+              <h2 class="hero-subtitle">
+                Frontend Developer • Associate Software Engineer Aspirant
+              </h2>
+
+              <!-- VALUE PROPOSITION -->
+              <p class="hero-description">
+                I build
+                <strong
+                  >production-ready, scalable, and animated web
+                  applications</strong
+                >
+                with a strong focus on
+                <strong
+                  >real-time dashboards, clean UI architecture, and
+                  performance-driven frontend systems</strong
+                >.
+              </p>
+
+              <!-- CURRENT ROLE -->
+              <p class="hero-description">
+                Currently working as a
+                <strong>Software Engineer Intern</strong> on an
+                <strong>IIoT-based Container Management Dashboard</strong>,
+                handling <strong>end-to-end UI modules</strong>, sensor data
+                visualization, testing, and SDLC-aligned development using
+                <strong>HTML, CSS, JavaScript, Python</strong>.
+              </p>
+
+              <!-- QUICK STATS / CREDIBILITY -->
+              <div class="hero-stats reveal">
+                <!-- Added inner reveal for stagger -->
+                <div class="stat stagger-item">
+                  <h3>2025</h3>
+                  <p>Engineering Graduate</p>
+                </div>
+                <div class="stat stagger-item">
+                  <h3>IIoT</h3>
+                  <p>Real-time Dashboards</p>
+                </div>
+                <div class="stat stagger-item">
+                  <h3>SDLC</h3>
+                  <p>Industry Practices</p>
+                </div>
+              </div>
+
+              <!-- HIGHLIGHTS -->
+              <div class="hero-highlights reveal">
+                <!-- Added inner reveal for stagger -->
+                <span class="stagger-item">⚡ Real-time UI Systems</span>
+                <span class="stagger-item">📊 Sensor Data Visualization</span>
+                <span class="stagger-item">🧩 End-to-End Module Ownership</span>
+                <span class="stagger-item">🛠 Clean & Maintainable Code</span>
+              </div>
+
+              <!-- CTA -->
+              <div class="hero-actions">
+                <a href="#projects" class="btn primary">View Projects</a>
+                <a href="#about" class="btn secondary">About Me</a>
+              </div>
+            </div>
+
+            <!-- IMAGE -->
+            <div class="hero-image reveal slide-right">
+              <!-- Slide in image -->
+              <div class="image-gradient">
+                <img src="assets/profile.png" alt="Shashank Swami" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section reveal slide-left">
+        <h2>About Me</h2>
+        <div class="about-content">
+          <p>
+            I am an engineering professional with hands-on experience in
+            designing and delivering
+            <strong>IIoT-based digital solutions</strong> within structured
+            software development life cycle (SDLC) environments. Currently, I am
+            contributing to a scalable
+            <strong>Container Management Dashboard</strong>, translating
+            business requirements into responsive application features and
+            performing testing and system validation using
+            <strong>JavaScript and Python</strong>.
+          </p>
+          <p style="margin-top: 1rem">
+            I demonstrate strong analytical thinking, attention to detail, and
+            an agile, collaborative mindset to build technology solutions that
+            address complex business challenges.
+          </p>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section id="experience" class="section reveal">
+        <h2>Experience</h2>
+        <div class="experience-timeline">
+          <div class="card experience-card stagger-item">
+            <div class="exp-header">
+              <h3>Software Engineer Intern</h3>
+              <span class="exp-date">2025 – Present</span>
+            </div>
+            <h4 class="company">
+              Netmbed Technologies — IIoT Container Management Dashboard
+            </h4>
+            <ul
+              style="
+                margin-top: 10px;
+                padding-left: 20px;
+                color: var(--muted);
+                line-height: 1.6;
+              "
+            >
+              <li>
+                Contributing to the design, development, and implementation of a
+                scalable IIoT-based container monitoring dashboard.
+              </li>
+              <li>
+                Developing responsive UI components to visualize real-time
+                sensor data including temperature, humidity, CO₂ levels, battery
+                health, and system alerts.
+              </li>
+              <li>
+                Translating functional and operational requirements into
+                implemented application features following structured SDLC
+                practices.
+              </li>
+              <li>
+                Performing functional testing, defect analysis, and root cause
+                identification to enhance system reliability and performance.
+              </li>
+              <li>
+                Collaborating with team members to manage parallel development
+                tasks and ensure timely delivery of assigned milestones.
+              </li>
+            </ul>
+            <div
+              class="tags"
+              style="margin-top: 15px; font-size: 0.85rem; opacity: 0.8"
+            >
+              <span>JavaScript</span> • <span>HTML/CSS</span> •
+              <span>Python</span> • <span>Git</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section reveal">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <!-- Programming -->
+          <div class="skill-category stagger-item">
+            <h3>Programming</h3>
+            <div class="skills">
+              <span>Python</span>
+              <span>C</span>
+              <span>C++</span>
+              <span>JavaScript</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>SQL</span>
+            </div>
+          </div>
+
+          <!-- Web Technologies -->
+          <div class="skill-category stagger-item">
+            <h3>Web Technologies</h3>
+            <div class="skills">
+              <span>Responsive Web Design</span>
+              <span>UI Development</span>
+              <span>HTML5 Canvas</span>
+            </div>
+          </div>
+
+          <!-- Core Concepts -->
+          <div class="skill-category stagger-item">
+            <h3>Core Concepts</h3>
+            <div class="skills">
+              <span>Data Structures</span>
+              <span>Problem Solving</span>
+              <span>Analytical Thinking</span>
+              <span>Root Cause Analysis</span>
+              <span>SDLC</span>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="skill-category stagger-item">
+            <h3>Tools</h3>
+            <div class="skills">
+              <span>Git & GitHub</span>
+              <span>VS Code</span>
+              <span>Cursor AI</span>
+              <span>Lovable</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section reveal">
+        <h2>Projects</h2>
+
+        <div class="projects">
+          <!-- Project 1 -->
+          <div class="card project-card stagger-item">
+            <h3>Autonomous Smart Floor Cleaning System</h3>
+            <ul
+              style="
+                margin-top: 10px;
+                padding-left: 20px;
+                font-size: 0.95rem;
+                color: var(--muted);
+                line-height: 1.5;
+              "
+            >
+              <li>
+                Designed and developed an autonomous robotic prototype for
+                intelligent navigation and obstacle avoidance using sensors and
+                microcontrollers.
+              </li>
+              <li>
+                Implemented path planning algorithms and automation logic
+                followed by functional testing and performance evaluation.
+              </li>
+              <li>
+                Optimized navigation accuracy through structured analysis and
+                systematic problem-solving techniques.
+              </li>
+              <li>
+                Prepared comprehensive technical documentation and published a
+                research paper detailing architecture and system performance.
+              </li>
+            </ul>
+            <div
+              class="tags"
+              style="margin-top: 10px; font-size: 0.85rem; opacity: 0.8"
+            >
+              <span>Arduino</span> • <span>Ultrasonic Sensors</span> •
+              <span>Python</span>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="card project-card stagger-item">
+            <h3>Portfolio Website</h3>
+            <p>
+              Modern animated personal portfolio featuring realistic physics
+              simulations (Rope/Verlet Integration) and glassmorphism UI.
+            </p>
+            <div
+              class="tags"
+              style="margin-top: 10px; font-size: 0.85rem; opacity: 0.8"
+            >
+              <span>HTML5 Canvas</span> • <span>JavaScript</span> •
+              <span>CSS Variables</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section id="education" class="section reveal">
+        <h2>Education</h2>
+        <div class="card stagger-item">
+          <div class="exp-header">
+            <h3>Alva's Institute of Engineering and Technology, Moodbidri</h3>
+            <span class="exp-date">Nov 2021 – May 2025</span>
+          </div>
+          <p class="company">
+            Bachelor of Engineering (Electronics and Communication Engineering)
+          </p>
+          <p style="color: var(--accent); font-weight: 600">CGPA: 7.39</p>
+        </div>
+      </section>
+
+      <!-- CERTIFICATES -->
+      <section id="certifications" class="section reveal">
+        <h2>Certifications</h2>
+        <div class="cert-grid">
+          <!-- Cert 1: Salesforce -->
+          <div class="cert-card stagger-item">
+            <div class="cert-inner">
+              <div class="cert-front">
+                <img
+                  src="assets/SALESFORCE.png"
+                  alt="Salesforce Certificate"
+                  onerror="
+                    this.src = 'https://placehold.co/400x300?text=Salesforce'
+                  "
+                />
+              </div>
+              <div class="cert-back">
+                <h3>Salesforce Developer</h3>
+                <p>SmartInternz</p>
+                <span
+                  style="
+                    font-size: 0.8rem;
+                    margin-top: 10px;
+                    color: var(--accent);
+                  "
+                  >Virtual Internship</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Cert 2: CodeChef -->
+          <div class="cert-card stagger-item">
+            <div class="cert-inner">
+              <div class="cert-front">
+                <img
+                  src="assets/cert-codechef.png"
+                  alt="CodeChef Certificate"
+                  onerror="
+                    this.src = 'https://placehold.co/400x300?text=CodeChef'
+                  "
+                />
+              </div>
+              <div class="cert-back">
+                <h3>Basic Programming & Data Structures</h3>
+                <p>CodeChef</p>
+                <span
+                  style="
+                    font-size: 0.8rem;
+                    margin-top: 10px;
+                    color: var(--accent);
+                  "
+                  >May 2024</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Cert 3: VLSI -->
+          <div class="cert-card stagger-item">
+            <div class="cert-inner">
+              <div class="cert-front">
+                <img
+                  src="assets/cert-vlsi.png"
+                  alt="VLSI Certificate"
+                  onerror="this.src = 'https://placehold.co/400x300?text=VLSI'"
+                />
+              </div>
+              <div class="cert-back">
+                <h3>VLSI Design & Verification</h3>
+                <p>Maven Silicon / Workshop</p>
+                <span
+                  style="
+                    font-size: 0.8rem;
+                    margin-top: 10px;
+                    color: var(--accent);
+                  "
+                  >Verified</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Cert 4: UiPath -->
+          <div class="cert-card stagger-item">
+            <div class="cert-inner">
+              <div class="cert-front">
+                <img
+                  src="assets/cert-uipath.png"
+                  alt="UiPath Automation Explorer"
+                  onerror="
+                    this.src = 'https://placehold.co/400x300?text=UiPath'
+                  "
+                />
+              </div>
+              <div class="cert-back">
+                <h3>Automation Explorer</h3>
+                <p>UiPath Academy</p>
+                <span
+                  style="
+                    font-size: 0.8rem;
+                    margin-top: 10px;
+                    color: var(--accent);
+                  "
+                  >Dec 2023</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Cert 5: NXT Wave -->
+          <div class="cert-card stagger-item">
+            <div class="cert-inner">
+              <div class="cert-front">
+                <img
+                  src="assets/cert-nxt.png"
+                  alt="NXT Wave Static Website"
+                  onerror="
+                    this.src = 'https://placehold.co/400x300?text=NXT+Wave'
+                  "
+                />
+              </div>
+              <div class="cert-back">
+                <h3>Static & Responsive Website Building</h3>
+                <p>NXT Wave</p>
+                <span
+                  style="
+                    font-size: 0.8rem;
+                    margin-top: 10px;
+                    color: var(--accent);
+                  "
+                  >Jan 2024</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Cert 6: Machine Learning -->
+          <div class="cert-card stagger-item">
+            <div class="cert-inner">
+              <div class="cert-front">
+                <img
+                  src="assets/cert-ml.png"
+                  alt="ML Workshop"
+                  onerror="
+                    this.src = 'https://placehold.co/400x300?text=ML+Cert'
+                  "
+                />
+              </div>
+              <div class="cert-back">
+                <h3>Machine Learning Workshop</h3>
+                <p>Skilled Professionals</p>
+                <span
+                  style="
+                    font-size: 0.8rem;
+                    margin-top: 10px;
+                    color: var(--accent);
+                  "
+                  >Jun 2024</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Cert 7: Cisco (Added back) -->
+          <div class="cert-card stagger-item">
+            <div class="cert-inner">
+              <div class="cert-front">
+                <img
+                  src="assets/cert-cisco.png"
+                  alt="Cisco Cybersecurity"
+                  onerror="
+                    this.src = 'https://placehold.co/400x300?text=Cisco+Cert'
+                  "
+                />
+              </div>
+              <div class="cert-back">
+                <h3>Introduction to Cybersecurity</h3>
+                <p>Cisco Networking Academy</p>
+                <span
+                  style="
+                    font-size: 0.8rem;
+                    margin-top: 10px;
+                    color: var(--accent);
+                  "
+                  >Verified</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- CONNECT MODAL -->
+    <div class="contact-modal" id="contactModal">
+      <div class="contact-card glass">
+        <button class="close-btn" onclick="closeContact()">✕</button>
+
+        <h2>Let’s Connect</h2>
+        <p>Have a project, opportunity, or just want to say hi?</p>
+
+        <form>
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea rows="4" placeholder="Your Message"></textarea>
+          <button type="submit" class="btn primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- JS -->
+    <script src="theme.js"></script>
+    <script src="scroll.js"></script>
+    <script src="rope.js"></script>
+  </body>
+</html>
